@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-luxury-black: #0B0B0B;
+  --color-luxury-charcoal: #1A1A1A;
+  --color-luxury-gold: #C6A769;
+  --color-luxury-gold-muted: rgba(198, 167, 105, 0.4);
+  --color-luxury-gold-hover: #AA8B53;
+  --color-luxury-white: #F5F5F5;
+}
+
+body {
+  background-color: var(--color-luxury-black);
+  color: var(--color-luxury-white);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background-color: var(--color-luxury-gold);
+  color: var(--color-luxury-black);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-luxury-black); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-luxury-charcoal); 
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-luxury-gold); 
+}
